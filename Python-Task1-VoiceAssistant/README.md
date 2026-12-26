@@ -110,6 +110,18 @@ It provided practical experience in developing a voice-controlled application us
 
 **Organization:** Oasis Infobyte
 
+## 13. Project Screenshots
+
+### Voice Assistant Output - Screenshot 1
+![Voice Assistant Screenshot 1](Screenshot%202026-12-26%20222238.jpg)
+
+### Voice Assistant Output - Screenshot 2
+![Voice Assistant Screenshot 2](Screenshot%202026-12-26%20222323.jpg)
+
+### Voice Assistant Output - Screenshot 3
+![Voice Assistant Screenshot 3](Screenshot%202026-12-26%20222357.jpg)
+
+
 **Program:** Python Programming Internship
 
 **Task:** Task 1 - Voice Assistant
