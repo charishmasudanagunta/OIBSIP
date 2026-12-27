@@ -52,3 +52,6 @@ This project helped me understand Python functions, loops, conditional statement
 - Organization: Oasis Infobyte
 - Internship: Python Programming SIP
 - Task: Task 2 – BMI Calculator
+- ## Output Screenshot
+
+![BMI Calculator Output](BMI_Calculator_Output.jpg)
