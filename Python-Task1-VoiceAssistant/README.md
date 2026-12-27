@@ -120,6 +120,11 @@ It provided practical experience in developing a voice-controlled application us
 
 ### Voice Assistant Output - Screenshot 3
 ![Voice Assistant Screenshot 3](Screenshot%202026-12-26%20222357.jpg)
+## Demo Video
+
+Watch the Voice Assistant project demonstration:
+
+[Click here to watch the demo video](VoiceAssistant_Demo.mp4)
 
 
 **Program:** Python Programming Internship
